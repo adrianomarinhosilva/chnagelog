@@ -1,0 +1,284 @@
+/**
+ * Estilos do plugin Changelog
+ */
+
+/* Tabela principal */
+.tab_cadre_fixehov th {
+  cursor: pointer;
+  background-color: #f5f5f5;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.tab_cadre_fixehov th:hover {
+  background-color: #e8e8e8;
+}
+
+.tab_cadre_fixehov td {
+  padding: 8px;
+}
+
+/* Status tags */
+.changelog-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  font-weight: 500;
+  text-align: center;
+  min-width: 80px;
+}
+
+.bg-blue-lt {
+  background-color: #eef4fa;
+  color: #3b678d;
+}
+
+.bg-yellow-lt {
+  background-color: #f8f5e9;
+  color: #a57c2c;
+}
+
+.bg-green-lt {
+  background-color: #eef4ee;
+  color: #3c6542;
+}
+
+.bg-red-lt {
+  background-color: #f7eaec;
+  color: #9c4a4a;
+}
+
+/* Cores para tipos */
+.tipo-correcao {
+  background-color: #eeeef4;
+  color: #4c5689;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Estilos para não-links de GMUD */
+.no-link-gmud {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   color: #666;
+   text-decoration: none;
+}
+.no-link-gmud i {
+   margin-right: 5px;
+   color: #888;
+}
+
+.tipo-implementacao {
+  background-color: #f2eef4;
+  color: #5d4770;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.tipo-atualizacao {
+  background-color: #f4edef;
+  color: #7d4959;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Cores para tipos de mudança */
+.mudanca-fixa {
+  background-color: #ebf3f7;
+  color: #3b6b8a;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.mudanca-temporaria {
+  background-color: #f7f2e9;
+  color: #a06b3f;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Cores para tipos de origem */
+.origem-plugin-criado {
+  background-color: #eef3ea;
+  color: #4b6944;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.origem-plugin-marketplace {
+  background-color: #f7f5e8;
+  color: #917c42;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.origem-arquivo-core {
+  background-color: #f3f3ea;
+  color: #5e5b45;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.origem-servidor {
+  background-color: #f2efed;
+  color: #5d4f48;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* Link GMUD */
+.link-gmud {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #4c7ca0;
+  font-size: 1.2em;
+}
+
+.link-gmud:hover {
+  color: #3d637f;
+}
+
+/* Modal */
+.modal-detail {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 10% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  width: 80%;
+  max-width: 800px;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+}
+
+/* Formulário */
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.form-group {
+  flex: 1 0 48%;
+  min-width: 250px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group-full {
+  flex: 1 0 100%;
+}
+
+/* Paginação personalizada */
+.pagination {
+  display: inline-flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pagination li {
+  margin: 0 2px;
+}
+
+.pagination li a {
+  display: inline-block;
+  padding: 6px 12px;
+  text-decoration: none;
+  color: #4c7ca0;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.pagination li.active a {
+  background-color: #4c7ca0;
+  color: white;
+  border-color: #4c7ca0;
+}
+
+.pagination li.disabled a {
+  color: #777;
+  cursor: not-allowed;
+  background-color: #fff;
+  border-color: #ddd;
+}
+
+.pagination li a:hover:not(.active) {
+  background-color: #eee;
+}
+
+/* Botões de ação na tabela */
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  border-radius: 0.2rem;
+}
+
+/* Botão de limpar pesquisa */
+.search-clear-btn {
+  margin-left: 5px;
+  padding: 6px 12px;
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-clear-btn:hover {
+  background-color: #e2e6ea;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 95%;
+    margin: 5% auto;
+  }
+  
+  .form-group {
+    flex: 1 0 100%;
+  }
+}
